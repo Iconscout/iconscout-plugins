@@ -13,6 +13,8 @@ Get access to 2 million+ design resources such as icons, illustration and stock 
 ### Figma
 Download it from [Figma Plugin Store](https://www.figma.com/c/plugin/744098704933821409/Iconscout)
 
+Read the [IconScout for Figma docs](https://docs.iconscout.com/docs/plugins/figma) to install it, sign in and insert assets.
+
 ### Adobe Xd
 Download it from [Adobe Xd Plugin Store](https://xd.adobelanding.com/en/xd-plugin-download/?name=570d8b62)
 
